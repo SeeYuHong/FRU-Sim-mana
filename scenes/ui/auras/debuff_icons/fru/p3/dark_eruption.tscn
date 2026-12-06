@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://coaqx2moxiana"]
+
+[ext_resource type="Texture2D" uid="uid://b7arihrp6vgic" path="res://assets/fru/debuff_icons/ultimate_relativity/dark_eruption.png" id="1"]
+
+[node name="DarkEruptionIcon" type="TextureRect" unique_id=1310796942]
+size_flags_horizontal = 8
+size_flags_vertical = 8
+tooltip_text = "Spell-in-Waiting: Dark Eruption"
+texture = ExtResource("1")
+metadata/debuff_name = "dark_eruption"

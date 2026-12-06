@@ -1,0 +1,128 @@
+[gd_scene format=3 uid="uid://dy8ep82qfwbg1"]
+
+[ext_resource type="Script" uid="uid://bt1ctmteddlnd" path="res://scenes/fru/p5/exawave/exawave.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://daugqshjhk7o" path="res://scenes/fru/p5/exawave/dark_wave.tscn" id="2"]
+[ext_resource type="PackedScene" uid="uid://bc70djyqj0lrc" path="res://scenes/fru/p5/exawave/light_wave.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://bu7tad7tj6l6e" path="res://scenes/fru/p5/exawave/baselight.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://b6ywtyxyl3c8m" path="res://scenes/fru/p5/exawave/lowlight.tscn" id="5"]
+[ext_resource type="PackedScene" uid="uid://ejn6fi7o3p3p" path="res://scenes/fru/p5/exawave/medlight.tscn" id="6"]
+[ext_resource type="PackedScene" uid="uid://ci2lmkux7c75g" path="res://scenes/fru/p5/exawave/highlight.tscn" id="7"]
+[ext_resource type="PackedScene" uid="uid://dyjn775k2aiya" path="res://scenes/fru/p5/exawave/box_highlight.tscn" id="8"]
+
+[sub_resource type="Animation" id="Animation_w837l"]
+resource_name = "exaline"
+length = 20.0
+step = 0.1
+tracks/0/type = "method"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2, 4, 5, 6.8, 8.8, 10.8, 12.8, 14.8, 16.8, 18.8),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"values": [{
+"args": [],
+"method": &"small_highlight"
+}, {
+"args": [],
+"method": &"med_highlight"
+}, {
+"args": [],
+"method": &"large_highlight"
+}, {
+"args": [],
+"method": &"box_highlight"
+}, {
+"args": [],
+"method": &"wave_hit"
+}, {
+"args": [],
+"method": &"wave_hit"
+}, {
+"args": [],
+"method": &"wave_hit"
+}, {
+"args": [],
+"method": &"wave_hit"
+}, {
+"args": [],
+"method": &"wave_hit"
+}, {
+"args": [],
+"method": &"wave_hit"
+}, {
+"args": [],
+"method": &"wave_hit"
+}]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_3jd6b"]
+_data = {
+&"exaline": SubResource("Animation_w837l")
+}
+
+[node name="Exawave" type="Node3D" unique_id=458825752]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, 0)
+script = ExtResource("1")
+
+[node name="WavesAB" type="Node3D" parent="." unique_id=758583372]
+unique_name_in_owner = true
+
+[node name="WaveDarkA" parent="WavesAB" unique_id=2012727778 instance=ExtResource("2")]
+unique_name_in_owner = true
+
+[node name="WaveLightB" parent="WavesAB" unique_id=939843961 instance=ExtResource("3")]
+unique_name_in_owner = true
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0, 0, 0)
+
+[node name="WavesCD" type="Node3D" parent="." unique_id=1030906829]
+unique_name_in_owner = true
+transform = Transform3D(0.707107, 0, 0.707107, 0, 1, 0, -0.707107, 0, 0.707107, 0, 0, 0)
+
+[node name="WaveDarkC" parent="WavesCD" unique_id=1340009277 instance=ExtResource("2")]
+unique_name_in_owner = true
+transform = Transform3D(-1, 0, 8.74228e-08, 0, 1, 0, -8.74228e-08, 0, -1, 0, 0, 0)
+
+[node name="WaveLightD" parent="WavesCD" unique_id=1675257682 instance=ExtResource("3")]
+unique_name_in_owner = true
+
+[node name="BaselightAB" parent="." unique_id=1768830145 instance=ExtResource("4")]
+unique_name_in_owner = true
+
+[node name="BaselightCD" parent="." unique_id=1557118800 instance=ExtResource("4")]
+unique_name_in_owner = true
+transform = Transform3D(0.707107, 0, 0.707107, 0, 1, 0, -0.707107, 0, 0.707107, 0, 0, 0)
+
+[node name="LowlightAB" parent="." unique_id=1829686159 instance=ExtResource("5")]
+unique_name_in_owner = true
+
+[node name="LowlightCD" parent="." unique_id=850298295 instance=ExtResource("5")]
+unique_name_in_owner = true
+transform = Transform3D(0.707107, 0, 0.707107, 0, 1, 0, -0.707107, 0, 0.707107, 0, 0, 0)
+
+[node name="MedlightAB" parent="." unique_id=26557071 instance=ExtResource("6")]
+unique_name_in_owner = true
+
+[node name="MedlightCD" parent="." unique_id=1186199584 instance=ExtResource("6")]
+unique_name_in_owner = true
+transform = Transform3D(0.707107, 0, 0.707107, 0, 1, 0, -0.707107, 0, 0.707107, 0, 0, 0)
+
+[node name="HighlightAB" parent="." unique_id=1079927216 instance=ExtResource("7")]
+unique_name_in_owner = true
+
+[node name="HighlightCD" parent="." unique_id=2099063235 instance=ExtResource("7")]
+unique_name_in_owner = true
+transform = Transform3D(0.707107, 0, 0.707107, 0, 1, 0, -0.707107, 0, 0.707107, 0, 0, 0)
+
+[node name="BoxHighlightAB" parent="." unique_id=1979527007 instance=ExtResource("8")]
+unique_name_in_owner = true
+
+[node name="BoxHighlightCD" parent="." unique_id=413749757 instance=ExtResource("8")]
+unique_name_in_owner = true
+transform = Transform3D(0.707107, 0, 0.707107, 0, 1, 0, -0.707107, 0, 0.707107, 0, 0, 0)
+
+[node name="ExawaveAnim" type="AnimationPlayer" parent="." unique_id=1229961674]
+unique_name_in_owner = true
+libraries/ = SubResource("AnimationLibrary_3jd6b")

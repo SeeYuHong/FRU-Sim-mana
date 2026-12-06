@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dmp33gbqijftl"]
+
+[ext_resource type="Script" path="res://scenes/common/controllers/tether_controller.gd" id="1"]
+
+[node name="TetherController" type="Node"]
+script = ExtResource("1")

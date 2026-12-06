@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://b2812k8oyvm7s"]
+
+[ext_resource type="Texture2D" uid="uid://ft30cm7ylgfh" path="res://assets/fru/debuff_icons/light_rampant/chains_locked.png" id="1"]
+
+[node name="FloatingFettersIcon" type="TextureRect"]
+size_flags_horizontal = 8
+size_flags_vertical = 8
+tooltip_text = "Floating Fetters (placeholder icon)"
+texture = ExtResource("1")
+metadata/debuff_name = "floating_fetters"

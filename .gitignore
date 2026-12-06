@@ -1,0 +1,12 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Game-ripped assets: never commit
+assets/
+
+# GDRE recovery log (local only)
+gdre_export.log
+
+# GDRE original bytecode
+.autoconverted/

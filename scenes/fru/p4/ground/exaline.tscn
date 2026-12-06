@@ -1,0 +1,1354 @@
+[gd_scene format=3 uid="uid://guspquw58s5f"]
+
+[ext_resource type="Script" uid="uid://cda00qft2bcmj" path="res://scenes/fru/p4/ground/exaline.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://d2dsrlb1yygk4" path="res://scenes/fru/p4/ground/exaline_arrow.tscn" id="2"]
+[ext_resource type="Material" uid="uid://cjjjij1l2xrvo" path="res://assets/fru/materials/exaflares/small1.tres" id="3"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5if2j"]
+resource_local_to_scene = true
+transparency = 1
+albedo_color = Color(1, 0.486275, 0.541176, 0)
+emission_enabled = true
+emission = Color(0.776471, 0.776471, 0.776471, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_oxdme"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_5if2j")
+size = Vector3(0.83, 0.105, 6.45)
+
+[sub_resource type="BoxMesh" id="BoxMesh_5ghx6"]
+resource_local_to_scene = true
+material = ExtResource("3")
+size = Vector3(0.83, 0.012, 4.225)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_aryqp"]
+resource_local_to_scene = true
+transparency = 1
+albedo_color = Color(1, 0.486275, 0.439216, 0.643137)
+emission = Color(0.776471, 0.776471, 0.776471, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_eq8cp"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_aryqp")
+size = Vector3(0.83, 0.012, 4.225)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0wrpc"]
+resource_local_to_scene = true
+transparency = 1
+albedo_color = Color(1, 0.486275, 0.439216, 0.643137)
+emission = Color(0.776471, 0.776471, 0.776471, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_h01lr"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_0wrpc")
+size = Vector3(0.83, 0.012, 4.225)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_38x7k"]
+resource_local_to_scene = true
+transparency = 1
+albedo_color = Color(1, 0.486275, 0.439216, 0.643137)
+emission = Color(0.776471, 0.776471, 0.776471, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_svbg4"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_38x7k")
+size = Vector3(0.83, 0.012, 4.225)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_klt86"]
+resource_local_to_scene = true
+transparency = 1
+albedo_color = Color(1, 0.486275, 0.541176, 0)
+emission_enabled = true
+emission = Color(0.776471, 0.776471, 0.776471, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_ukgay"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_klt86")
+size = Vector3(0.83, 0.105, 6.45)
+
+[sub_resource type="BoxMesh" id="BoxMesh_ikfs3"]
+resource_local_to_scene = true
+material = ExtResource("3")
+size = Vector3(0.83, 0.012, 4.225)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_q5ag8"]
+resource_local_to_scene = true
+transparency = 1
+albedo_color = Color(1, 0.486275, 0.439216, 0.643137)
+emission = Color(0.776471, 0.776471, 0.776471, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_vje8b"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_q5ag8")
+size = Vector3(0.83, 0.012, 4.225)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ecjq2"]
+resource_local_to_scene = true
+transparency = 1
+albedo_color = Color(1, 0.486275, 0.439216, 0.643137)
+emission = Color(0.776471, 0.776471, 0.776471, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_copfk"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_ecjq2")
+size = Vector3(0.83, 0.012, 4.225)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2bw3y"]
+resource_local_to_scene = true
+transparency = 1
+albedo_color = Color(1, 0.486275, 0.439216, 0.643137)
+emission = Color(0.776471, 0.776471, 0.776471, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_4gkam"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_2bw3y")
+size = Vector3(0.83, 0.012, 4.225)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_n56wo"]
+resource_local_to_scene = true
+transparency = 1
+albedo_color = Color(1, 0.486275, 0.541176, 0)
+emission_enabled = true
+emission = Color(0.776471, 0.776471, 0.776471, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_42h02"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_n56wo")
+size = Vector3(0.83, 0.105, 6.45)
+
+[sub_resource type="BoxMesh" id="BoxMesh_3u3vs"]
+resource_local_to_scene = true
+material = ExtResource("3")
+size = Vector3(0.83, 0.012, 4.225)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_m4i64"]
+resource_local_to_scene = true
+transparency = 1
+albedo_color = Color(1, 0.486275, 0.439216, 0.643137)
+emission = Color(0.776471, 0.776471, 0.776471, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_dsqcd"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_m4i64")
+size = Vector3(0.83, 0.012, 4.225)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_juwyv"]
+resource_local_to_scene = true
+transparency = 1
+albedo_color = Color(1, 0.486275, 0.439216, 0.643137)
+emission = Color(0.776471, 0.776471, 0.776471, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_6ja7u"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_juwyv")
+size = Vector3(0.83, 0.012, 4.225)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dd08y"]
+resource_local_to_scene = true
+transparency = 1
+albedo_color = Color(1, 0.486275, 0.439216, 0.643137)
+emission = Color(0.776471, 0.776471, 0.776471, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_p04md"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_dd08y")
+size = Vector3(0.83, 0.012, 4.225)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fj6u1"]
+resource_local_to_scene = true
+transparency = 1
+albedo_color = Color(1, 0.486275, 0.541176, 0)
+emission_enabled = true
+emission = Color(0.776471, 0.776471, 0.776471, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_b24al"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_fj6u1")
+size = Vector3(0.83, 0.105, 6.45)
+
+[sub_resource type="BoxMesh" id="BoxMesh_ki4nk"]
+resource_local_to_scene = true
+material = ExtResource("3")
+size = Vector3(0.83, 0.012, 4.225)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_655ys"]
+resource_local_to_scene = true
+transparency = 1
+albedo_color = Color(1, 0.486275, 0.439216, 0.643137)
+emission = Color(0.776471, 0.776471, 0.776471, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_enab4"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_655ys")
+size = Vector3(0.83, 0.012, 4.225)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vea5x"]
+resource_local_to_scene = true
+transparency = 1
+albedo_color = Color(1, 0.486275, 0.439216, 0.643137)
+emission = Color(0.776471, 0.776471, 0.776471, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_pu86q"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_vea5x")
+size = Vector3(0.83, 0.012, 4.225)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ausrk"]
+resource_local_to_scene = true
+transparency = 1
+albedo_color = Color(1, 0.486275, 0.439216, 0.643137)
+emission = Color(0.776471, 0.776471, 0.776471, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_jaslw"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_ausrk")
+size = Vector3(0.83, 0.012, 4.225)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0m1y4"]
+resource_local_to_scene = true
+transparency = 1
+albedo_color = Color(1, 0.486275, 0.541176, 0)
+emission_enabled = true
+emission = Color(0.776471, 0.776471, 0.776471, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_dftyl"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_0m1y4")
+size = Vector3(0.83, 0.105, 6.45)
+
+[sub_resource type="BoxMesh" id="BoxMesh_vkvxg"]
+resource_local_to_scene = true
+material = ExtResource("3")
+size = Vector3(0.83, 0.012, 4.225)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0apaj"]
+resource_local_to_scene = true
+transparency = 1
+albedo_color = Color(1, 0.486275, 0.439216, 0.643137)
+emission = Color(0.776471, 0.776471, 0.776471, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_5hmog"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_0apaj")
+size = Vector3(0.83, 0.012, 4.225)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vy6sa"]
+resource_local_to_scene = true
+transparency = 1
+albedo_color = Color(1, 0.486275, 0.439216, 0.643137)
+emission = Color(0.776471, 0.776471, 0.776471, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_hgdps"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_vy6sa")
+size = Vector3(0.83, 0.012, 4.225)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rvaft"]
+resource_local_to_scene = true
+transparency = 1
+albedo_color = Color(1, 0.486275, 0.439216, 0.643137)
+emission = Color(0.776471, 0.776471, 0.776471, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_jxg1b"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_rvaft")
+size = Vector3(0.83, 0.012, 4.225)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5r4jp"]
+resource_local_to_scene = true
+transparency = 1
+albedo_color = Color(1, 0.486275, 0.541176, 0)
+emission_enabled = true
+emission = Color(0.776471, 0.776471, 0.776471, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_y2tda"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_5r4jp")
+size = Vector3(0.83, 0.105, 6.45)
+
+[sub_resource type="BoxMesh" id="BoxMesh_6vay2"]
+resource_local_to_scene = true
+material = ExtResource("3")
+size = Vector3(0.83, 0.012, 4.225)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_57tbe"]
+resource_local_to_scene = true
+transparency = 1
+albedo_color = Color(1, 0.486275, 0.439216, 0.643137)
+emission = Color(0.776471, 0.776471, 0.776471, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_awy0r"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_57tbe")
+size = Vector3(0.83, 0.012, 4.225)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ysf7i"]
+resource_local_to_scene = true
+transparency = 1
+albedo_color = Color(1, 0.486275, 0.439216, 0.643137)
+emission = Color(0.776471, 0.776471, 0.776471, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_rr7rg"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_ysf7i")
+size = Vector3(0.83, 0.012, 4.225)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lfn7x"]
+resource_local_to_scene = true
+transparency = 1
+albedo_color = Color(1, 0.486275, 0.439216, 0.643137)
+emission = Color(0.776471, 0.776471, 0.776471, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_v3feh"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_lfn7x")
+size = Vector3(0.83, 0.012, 4.225)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lu7yd"]
+resource_local_to_scene = true
+transparency = 1
+albedo_color = Color(1, 0.486275, 0.541176, 0)
+emission_enabled = true
+emission = Color(0.776471, 0.776471, 0.776471, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_60v1j"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_lu7yd")
+size = Vector3(0.83, 0.105, 6.45)
+
+[sub_resource type="BoxMesh" id="BoxMesh_il632"]
+resource_local_to_scene = true
+material = ExtResource("3")
+size = Vector3(0.83, 0.012, 4.225)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jc5hx"]
+resource_local_to_scene = true
+transparency = 1
+albedo_color = Color(1, 0.486275, 0.439216, 0.643137)
+emission = Color(0.776471, 0.776471, 0.776471, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_i3855"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_jc5hx")
+size = Vector3(0.83, 0.012, 4.225)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_uvyxm"]
+resource_local_to_scene = true
+transparency = 1
+albedo_color = Color(1, 0.486275, 0.439216, 0.643137)
+emission = Color(0.776471, 0.776471, 0.776471, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_mngcq"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_uvyxm")
+size = Vector3(0.83, 0.012, 4.225)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_e6h8o"]
+resource_local_to_scene = true
+transparency = 1
+albedo_color = Color(1, 0.486275, 0.439216, 0.643137)
+emission = Color(0.776471, 0.776471, 0.776471, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_3g7t4"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_e6h8o")
+size = Vector3(0.83, 0.012, 4.225)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mxke0"]
+resource_local_to_scene = true
+transparency = 1
+albedo_color = Color(0.690196, 0.298039, 0.203922, 0.113725)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_e60b2"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_mxke0")
+size = Vector2(97, 23.74)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ks3n1"]
+resource_local_to_scene = true
+transparency = 1
+albedo_color = Color(0.69, 0.298, 0.204, 0)
+emission_enabled = true
+emission = Color(0.941176, 0.882353, 0.8, 1)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_ey5up"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_ks3n1")
+size = Vector2(97, 0.291)
+
+[sub_resource type="Animation" id="Animation_jm4v7"]
+resource_local_to_scene = true
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Fill:mesh:material:albedo_color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0.690196, 0.298039, 0.203922, 0.113725)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0.1, 47.48)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath(".:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="Animation" id="Animation_ifibx"]
+resource_local_to_scene = true
+resource_name = "exaline_E"
+length = 20.0
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 8.7),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 2.7, 2.8, 4.7, 4.8, 6.7, 6.8, 8.7),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 0.1, 47.48), Vector3(0, 0.1, 47.48), Vector3(0, 0.1, 23.74), Vector3(0, 0.1, 23.74), Vector3(0, 0.1, 0), Vector3(0, 0.1, 0), Vector3(0, 0.1, -23.74), Vector3(0, 0.1, -23.74)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath(".:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Fill:mesh:material:albedo_color")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.7, 2.4, 2.7, 3.2, 3.7, 4.4, 4.7, 5.2, 5.7, 6.4, 6.7, 7.2, 7.7, 8.4, 8.7),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Color(0.69, 0.298, 0.204, 0), Color(0.690196, 0.298039, 0.203922, 0.113725), Color(0.690196, 0.298039, 0.203922, 0.113725), Color(0.69, 0.298, 0.204, 0), Color(0.69, 0.298, 0.204, 0), Color(0.690196, 0.298039, 0.203922, 0.113725), Color(0.690196, 0.298039, 0.203922, 0.113725), Color(0.69, 0.298, 0.204, 0), Color(0.69, 0.298, 0.204, 0), Color(0.690196, 0.298039, 0.203922, 0.113725), Color(0.690196, 0.298039, 0.203922, 0.113725), Color(0.69, 0.298, 0.204, 0), Color(0.69, 0.298, 0.204, 0), Color(0.690196, 0.298039, 0.203922, 0.113725), Color(0.690196, 0.298039, 0.203922, 0.113725), Color(0.69, 0.298, 0.204, 0)]
+}
+tracks/4/type = "animation"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Arrows/Arrow7/ArrowAnimationPlayer")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"clips": PackedStringArray("arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse"),
+"times": PackedFloat32Array(0.1, 1.33, 3.3, 5.3, 7.3)
+}
+tracks/5/type = "animation"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Arrows/Arrow/ArrowAnimationPlayer")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"clips": PackedStringArray("arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse"),
+"times": PackedFloat32Array(0.1, 1.33, 3.3, 5.3, 7.3)
+}
+tracks/6/type = "animation"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Arrows/Arrow2/ArrowAnimationPlayer")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"clips": PackedStringArray("arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse"),
+"times": PackedFloat32Array(0.1, 1.33, 3.3, 5.3, 7.3)
+}
+tracks/7/type = "animation"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("Arrows/Arrow3/ArrowAnimationPlayer")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"clips": PackedStringArray("arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse"),
+"times": PackedFloat32Array(0.1, 1.33, 3.3, 5.3, 7.3)
+}
+tracks/8/type = "animation"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("Arrows/Arrow4/ArrowAnimationPlayer")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"clips": PackedStringArray("arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse"),
+"times": PackedFloat32Array(0.1, 1.33, 3.3, 5.3, 7.3)
+}
+tracks/9/type = "animation"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("Arrows/Arrow5/ArrowAnimationPlayer")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"clips": PackedStringArray("arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse"),
+"times": PackedFloat32Array(0.1, 1.33, 3.3, 5.3, 7.3)
+}
+tracks/10/type = "animation"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("Arrows/Arrow6/ArrowAnimationPlayer")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"clips": PackedStringArray("arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse"),
+"times": PackedFloat32Array(0.1, 1.33, 3.3, 5.3, 7.3)
+}
+tracks/11/type = "method"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath(".")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(2.7, 4.7, 6.7, 8.7),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"values": [{
+"args": [Vector2(0, 47.48), "e"],
+"method": &"spawn_line"
+}, {
+"args": [Vector2(0, 23.74), "e"],
+"method": &"spawn_line"
+}, {
+"args": [Vector2(0, 0), "e"],
+"method": &"spawn_line"
+}, {
+"args": [Vector2(0, -23.74), "e"],
+"method": &"spawn_line"
+}]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("Fill/Border1:mesh:material:albedo_color")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0, 0.8, 2.3, 2.6, 3.2, 3.8, 4.3, 4.6, 5.2, 5.8, 6.3, 6.6, 7.2, 7.8, 8.3, 8.6),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Color(0.69, 0.298, 0.204, 0), Color(0.941176, 0.882353, 0.8, 1), Color(0.941176, 0.882353, 0.8, 1), Color(0.69, 0.298, 0.204, 0), Color(0.69, 0.298, 0.204, 0), Color(0.941176, 0.882353, 0.8, 1), Color(0.941176, 0.882353, 0.8, 1), Color(0.69, 0.298, 0.204, 0), Color(0.69, 0.298, 0.204, 0), Color(0.941176, 0.882353, 0.8, 1), Color(0.941176, 0.882353, 0.8, 1), Color(0.69, 0.298, 0.204, 0), Color(0.69, 0.298, 0.204, 0), Color(0.941176, 0.882353, 0.8, 1), Color(0.941176, 0.882353, 0.8, 1), Color(0.69, 0.298, 0.204, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_07ktb"]
+resource_local_to_scene = true
+resource_name = "exaline_N"
+length = 20.0
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 8.7),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 2.7, 2.8, 4.7, 4.8, 6.7, 6.8, 8.7),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(47.48, 0.1, 0), Vector3(47.48, 0.1, 0), Vector3(23.74, 0.1, 0), Vector3(23.74, 0.1, 0), Vector3(0, 0.1, 0), Vector3(0, 0.1, 0), Vector3(-23.74, 0.1, 0), Vector3(-23.74, 0.1, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath(".:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 1.5708, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Fill:mesh:material:albedo_color")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.7, 2.4, 2.7, 3.2, 3.7, 4.4, 4.7, 5.2, 5.7, 6.4, 6.7, 7.2, 7.7, 8.4, 8.7),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Color(0.69, 0.298, 0.204, 0), Color(0.690196, 0.298039, 0.203922, 0.113725), Color(0.690196, 0.298039, 0.203922, 0.113725), Color(0.69, 0.298, 0.204, 0), Color(0.69, 0.298, 0.204, 0), Color(0.690196, 0.298039, 0.203922, 0.113725), Color(0.690196, 0.298039, 0.203922, 0.113725), Color(0.69, 0.298, 0.204, 0), Color(0.69, 0.298, 0.204, 0), Color(0.690196, 0.298039, 0.203922, 0.113725), Color(0.690196, 0.298039, 0.203922, 0.113725), Color(0.69, 0.298, 0.204, 0), Color(0.69, 0.298, 0.204, 0), Color(0.690196, 0.298039, 0.203922, 0.113725), Color(0.690196, 0.298039, 0.203922, 0.113725), Color(0.69, 0.298, 0.204, 0)]
+}
+tracks/4/type = "animation"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Arrows/Arrow7/ArrowAnimationPlayer")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"clips": PackedStringArray("arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse"),
+"times": PackedFloat32Array(0.1, 1.33, 3.3, 5.3, 7.3)
+}
+tracks/5/type = "animation"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Arrows/Arrow/ArrowAnimationPlayer")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"clips": PackedStringArray("arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse"),
+"times": PackedFloat32Array(0.1, 1.33, 3.3, 5.3, 7.3)
+}
+tracks/6/type = "animation"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Arrows/Arrow2/ArrowAnimationPlayer")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"clips": PackedStringArray("arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse"),
+"times": PackedFloat32Array(0.1, 1.33, 3.3, 5.3, 7.3)
+}
+tracks/7/type = "animation"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("Arrows/Arrow3/ArrowAnimationPlayer")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"clips": PackedStringArray("arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse"),
+"times": PackedFloat32Array(0.1, 1.33, 3.3, 5.3, 7.3)
+}
+tracks/8/type = "animation"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("Arrows/Arrow4/ArrowAnimationPlayer")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"clips": PackedStringArray("arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse"),
+"times": PackedFloat32Array(0.1, 1.33, 3.3, 5.3, 7.3)
+}
+tracks/9/type = "animation"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("Arrows/Arrow5/ArrowAnimationPlayer")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"clips": PackedStringArray("arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse"),
+"times": PackedFloat32Array(0.1, 1.33, 3.3, 5.3, 7.3)
+}
+tracks/10/type = "animation"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("Arrows/Arrow6/ArrowAnimationPlayer")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"clips": PackedStringArray("arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse"),
+"times": PackedFloat32Array(0.1, 1.33, 3.3, 5.3, 7.3)
+}
+tracks/11/type = "method"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath(".")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(2.7, 4.7, 6.7, 8.7),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"values": [{
+"args": [Vector2(47.48, 0), "n"],
+"method": &"spawn_line"
+}, {
+"args": [Vector2(23.74, 0), "n"],
+"method": &"spawn_line"
+}, {
+"args": [Vector2(0, 0), "n"],
+"method": &"spawn_line"
+}, {
+"args": [Vector2(-23.74, 0), "n"],
+"method": &"spawn_line"
+}]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("Fill/Border1:mesh:material:albedo_color")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0, 0.8, 2.3, 2.6, 3.2, 3.8, 4.3, 4.6, 5.2, 5.8, 6.3, 6.6, 7.2, 7.8, 8.3, 8.6),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Color(0.69, 0.298, 0.204, 0), Color(0.941176, 0.882353, 0.8, 1), Color(0.941176, 0.882353, 0.8, 1), Color(0.69, 0.298, 0.204, 0), Color(0.69, 0.298, 0.204, 0), Color(0.941176, 0.882353, 0.8, 1), Color(0.941176, 0.882353, 0.8, 1), Color(0.69, 0.298, 0.204, 0), Color(0.69, 0.298, 0.204, 0), Color(0.941176, 0.882353, 0.8, 1), Color(0.941176, 0.882353, 0.8, 1), Color(0.69, 0.298, 0.204, 0), Color(0.69, 0.298, 0.204, 0), Color(0.941176, 0.882353, 0.8, 1), Color(0.941176, 0.882353, 0.8, 1), Color(0.69, 0.298, 0.204, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_jj8p5"]
+resource_local_to_scene = true
+resource_name = "exaline_S"
+length = 20.0
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 8.7),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 2.7, 2.8, 4.7, 4.8, 6.7, 6.8, 8.7),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(-47.48, 0.1, 0), Vector3(-47.48, 0.1, 0), Vector3(-23.74, 0.1, 0), Vector3(-23.74, 0.1, 0), Vector3(0, 0.1, 0), Vector3(0, 0.1, 0), Vector3(23.74, 0.1, 0), Vector3(23.74, 0.1, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath(".:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, -1.5708, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Fill:mesh:material:albedo_color")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.7, 2.4, 2.7, 3.2, 3.7, 4.4, 4.7, 5.2, 5.7, 6.4, 6.7, 7.2, 7.7, 8.4, 8.7),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Color(0.69, 0.298, 0.204, 0), Color(0.690196, 0.298039, 0.203922, 0.113725), Color(0.690196, 0.298039, 0.203922, 0.113725), Color(0.69, 0.298, 0.204, 0), Color(0.69, 0.298, 0.204, 0), Color(0.690196, 0.298039, 0.203922, 0.113725), Color(0.690196, 0.298039, 0.203922, 0.113725), Color(0.69, 0.298, 0.204, 0), Color(0.69, 0.298, 0.204, 0), Color(0.690196, 0.298039, 0.203922, 0.113725), Color(0.690196, 0.298039, 0.203922, 0.113725), Color(0.69, 0.298, 0.204, 0), Color(0.69, 0.298, 0.204, 0), Color(0.690196, 0.298039, 0.203922, 0.113725), Color(0.690196, 0.298039, 0.203922, 0.113725), Color(0.69, 0.298, 0.204, 0)]
+}
+tracks/4/type = "animation"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Arrows/Arrow7/ArrowAnimationPlayer")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"clips": PackedStringArray("arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse"),
+"times": PackedFloat32Array(0.1, 1.33, 3.3, 5.3, 7.3)
+}
+tracks/5/type = "animation"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Arrows/Arrow/ArrowAnimationPlayer")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"clips": PackedStringArray("arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse"),
+"times": PackedFloat32Array(0.1, 1.33, 3.3, 5.3, 7.3)
+}
+tracks/6/type = "animation"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Arrows/Arrow2/ArrowAnimationPlayer")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"clips": PackedStringArray("arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse"),
+"times": PackedFloat32Array(0.1, 1.33, 3.3, 5.3, 7.3)
+}
+tracks/7/type = "animation"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("Arrows/Arrow3/ArrowAnimationPlayer")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"clips": PackedStringArray("arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse"),
+"times": PackedFloat32Array(0.1, 1.33, 3.3, 5.3, 7.3)
+}
+tracks/8/type = "animation"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("Arrows/Arrow4/ArrowAnimationPlayer")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"clips": PackedStringArray("arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse"),
+"times": PackedFloat32Array(0.1, 1.33, 3.3, 5.3, 7.3)
+}
+tracks/9/type = "animation"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("Arrows/Arrow5/ArrowAnimationPlayer")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"clips": PackedStringArray("arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse"),
+"times": PackedFloat32Array(0.1, 1.33, 3.3, 5.3, 7.3)
+}
+tracks/10/type = "animation"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("Arrows/Arrow6/ArrowAnimationPlayer")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"clips": PackedStringArray("arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse"),
+"times": PackedFloat32Array(0.1, 1.33, 3.3, 5.3, 7.3)
+}
+tracks/11/type = "method"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath(".")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(2.7, 4.7, 6.7, 8.7),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"values": [{
+"args": [Vector2(-47.48, 0), "s"],
+"method": &"spawn_line"
+}, {
+"args": [Vector2(-23.74, 0), "s"],
+"method": &"spawn_line"
+}, {
+"args": [Vector2(0, 0), "s"],
+"method": &"spawn_line"
+}, {
+"args": [Vector2(23.74, 0), "s"],
+"method": &"spawn_line"
+}]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("Fill/Border1:mesh:material:albedo_color")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0, 0.8, 2.3, 2.6, 3.2, 3.8, 4.3, 4.6, 5.2, 5.8, 6.3, 6.6, 7.2, 7.8, 8.3, 8.6),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Color(0.69, 0.298, 0.204, 0), Color(0.941176, 0.882353, 0.8, 1), Color(0.941176, 0.882353, 0.8, 1), Color(0.69, 0.298, 0.204, 0), Color(0.69, 0.298, 0.204, 0), Color(0.941176, 0.882353, 0.8, 1), Color(0.941176, 0.882353, 0.8, 1), Color(0.69, 0.298, 0.204, 0), Color(0.69, 0.298, 0.204, 0), Color(0.941176, 0.882353, 0.8, 1), Color(0.941176, 0.882353, 0.8, 1), Color(0.69, 0.298, 0.204, 0), Color(0.69, 0.298, 0.204, 0), Color(0.941176, 0.882353, 0.8, 1), Color(0.941176, 0.882353, 0.8, 1), Color(0.69, 0.298, 0.204, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_5auut"]
+resource_local_to_scene = true
+resource_name = "exaline_W"
+length = 20.0
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 8.7),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 2.7, 2.8, 4.7, 4.8, 6.7, 6.8, 8.7),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 0.1, -47.48), Vector3(0, 0.1, -47.48), Vector3(0, 0.1, -23.74), Vector3(0, 0.1, -23.74), Vector3(0, 0.1, 0), Vector3(0, 0.1, 0), Vector3(0, 0.1, 23.74), Vector3(0, 0.1, 23.74)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath(".:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 3.14159, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Fill:mesh:material:albedo_color")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.7, 2.4, 2.7, 3.2, 3.7, 4.4, 4.7, 5.2, 5.7, 6.4, 6.7, 7.2, 7.7, 8.4, 8.7),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Color(0.69, 0.298, 0.204, 0), Color(0.690196, 0.298039, 0.203922, 0.113725), Color(0.690196, 0.298039, 0.203922, 0.113725), Color(0.69, 0.298, 0.204, 0), Color(0.69, 0.298, 0.204, 0), Color(0.690196, 0.298039, 0.203922, 0.113725), Color(0.690196, 0.298039, 0.203922, 0.113725), Color(0.69, 0.298, 0.204, 0), Color(0.69, 0.298, 0.204, 0), Color(0.690196, 0.298039, 0.203922, 0.113725), Color(0.690196, 0.298039, 0.203922, 0.113725), Color(0.69, 0.298, 0.204, 0), Color(0.69, 0.298, 0.204, 0), Color(0.690196, 0.298039, 0.203922, 0.113725), Color(0.690196, 0.298039, 0.203922, 0.113725), Color(0.69, 0.298, 0.204, 0)]
+}
+tracks/4/type = "animation"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Arrows/Arrow7/ArrowAnimationPlayer")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"clips": PackedStringArray("arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse"),
+"times": PackedFloat32Array(0.1, 1.33, 3.3, 5.3, 7.3)
+}
+tracks/5/type = "animation"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Arrows/Arrow/ArrowAnimationPlayer")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"clips": PackedStringArray("arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse"),
+"times": PackedFloat32Array(0.1, 1.33, 3.3, 5.3, 7.3)
+}
+tracks/6/type = "animation"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Arrows/Arrow2/ArrowAnimationPlayer")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"clips": PackedStringArray("arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse"),
+"times": PackedFloat32Array(0.1, 1.33, 3.3, 5.3, 7.3)
+}
+tracks/7/type = "animation"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("Arrows/Arrow3/ArrowAnimationPlayer")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"clips": PackedStringArray("arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse"),
+"times": PackedFloat32Array(0.1, 1.33, 3.3, 5.3, 7.3)
+}
+tracks/8/type = "animation"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("Arrows/Arrow4/ArrowAnimationPlayer")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"clips": PackedStringArray("arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse"),
+"times": PackedFloat32Array(0.1, 1.33, 3.3, 5.3, 7.3)
+}
+tracks/9/type = "animation"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("Arrows/Arrow5/ArrowAnimationPlayer")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"clips": PackedStringArray("arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse"),
+"times": PackedFloat32Array(0.1, 1.33, 3.3, 5.3, 7.3)
+}
+tracks/10/type = "animation"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("Arrows/Arrow6/ArrowAnimationPlayer")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"clips": PackedStringArray("arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse", "arrow_pulse"),
+"times": PackedFloat32Array(0.1, 1.33, 3.3, 5.3, 7.3)
+}
+tracks/11/type = "method"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath(".")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(2.7, 4.7, 6.7, 8.7),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"values": [{
+"args": [Vector2(0, -47.48), "w"],
+"method": &"spawn_line"
+}, {
+"args": [Vector2(0, -23.74), "w"],
+"method": &"spawn_line"
+}, {
+"args": [Vector2(0, 0), "w"],
+"method": &"spawn_line"
+}, {
+"args": [Vector2(0, 23.74), "w"],
+"method": &"spawn_line"
+}]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("Fill/Border1:mesh:material:albedo_color")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0, 0.8, 2.3, 2.6, 3.2, 3.8, 4.3, 4.6, 5.2, 5.8, 6.3, 6.6, 7.2, 7.8, 8.3, 8.6),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Color(0.69, 0.298, 0.204, 0), Color(0.941176, 0.882353, 0.8, 1), Color(0.941176, 0.882353, 0.8, 1), Color(0.69, 0.298, 0.204, 0), Color(0.69, 0.298, 0.204, 0), Color(0.941176, 0.882353, 0.8, 1), Color(0.941176, 0.882353, 0.8, 1), Color(0.69, 0.298, 0.204, 0), Color(0.69, 0.298, 0.204, 0), Color(0.941176, 0.882353, 0.8, 1), Color(0.941176, 0.882353, 0.8, 1), Color(0.69, 0.298, 0.204, 0), Color(0.69, 0.298, 0.204, 0), Color(0.941176, 0.882353, 0.8, 1), Color(0.941176, 0.882353, 0.8, 1), Color(0.69, 0.298, 0.204, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_o8o4h"]
+_data = {
+&"RESET": SubResource("Animation_jm4v7"),
+&"exaline_E": SubResource("Animation_ifibx"),
+&"exaline_N": SubResource("Animation_07ktb"),
+&"exaline_S": SubResource("Animation_jj8p5"),
+&"exaline_W": SubResource("Animation_5auut")
+}
+
+[node name="Exaline" type="Node3D" unique_id=1972366603]
+transform = Transform3D(-1, 0, 2.53518e-06, 0, 1, 0, -2.53518e-06, 0, -1, 0, 0.1, 47.48)
+visible = false
+script = ExtResource("1")
+
+[node name="Arrows" type="Node3D" parent="." unique_id=291282040]
+transform = Transform3D(1.1, 0, 0, 0, 1.1, 0, 0, 0, 1.1, 0, 0, -5)
+
+[node name="Arrow" parent="Arrows" unique_id=992357767 instance=ExtResource("2")]
+
+[node name="LargeArrow" parent="Arrows/Arrow" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -12.86)
+
+[node name="ArmR" parent="Arrows/Arrow/LargeArrow" index="0"]
+mesh = SubResource("BoxMesh_oxdme")
+
+[node name="ArmL" parent="Arrows/Arrow/LargeArrow" index="1"]
+mesh = SubResource("BoxMesh_oxdme")
+
+[node name="ArmR" parent="Arrows/Arrow/SmallArrow1" index="0"]
+mesh = SubResource("BoxMesh_5ghx6")
+
+[node name="ArmL" parent="Arrows/Arrow/SmallArrow1" index="1"]
+mesh = SubResource("BoxMesh_5ghx6")
+
+[node name="ArmR" parent="Arrows/Arrow/SmallArrow2" index="0"]
+mesh = SubResource("BoxMesh_eq8cp")
+
+[node name="ArmL" parent="Arrows/Arrow/SmallArrow2" index="1"]
+mesh = SubResource("BoxMesh_eq8cp")
+
+[node name="ArmR" parent="Arrows/Arrow/SmallArrow3" index="0"]
+mesh = SubResource("BoxMesh_h01lr")
+
+[node name="ArmL" parent="Arrows/Arrow/SmallArrow3" index="1"]
+mesh = SubResource("BoxMesh_h01lr")
+
+[node name="ArmR" parent="Arrows/Arrow/SmallArrow4" index="0"]
+mesh = SubResource("BoxMesh_svbg4")
+
+[node name="ArmL" parent="Arrows/Arrow/SmallArrow4" index="1"]
+mesh = SubResource("BoxMesh_svbg4")
+
+[node name="Arrow2" parent="Arrows" unique_id=986240513 instance=ExtResource("2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.5, 0, 0)
+
+[node name="LargeArrow" parent="Arrows/Arrow2" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -12.86)
+
+[node name="ArmR" parent="Arrows/Arrow2/LargeArrow" index="0"]
+mesh = SubResource("BoxMesh_ukgay")
+
+[node name="ArmL" parent="Arrows/Arrow2/LargeArrow" index="1"]
+mesh = SubResource("BoxMesh_ukgay")
+
+[node name="ArmR" parent="Arrows/Arrow2/SmallArrow1" index="0"]
+mesh = SubResource("BoxMesh_ikfs3")
+
+[node name="ArmL" parent="Arrows/Arrow2/SmallArrow1" index="1"]
+mesh = SubResource("BoxMesh_ikfs3")
+
+[node name="ArmR" parent="Arrows/Arrow2/SmallArrow2" index="0"]
+mesh = SubResource("BoxMesh_vje8b")
+
+[node name="ArmL" parent="Arrows/Arrow2/SmallArrow2" index="1"]
+mesh = SubResource("BoxMesh_vje8b")
+
+[node name="ArmR" parent="Arrows/Arrow2/SmallArrow3" index="0"]
+mesh = SubResource("BoxMesh_copfk")
+
+[node name="ArmL" parent="Arrows/Arrow2/SmallArrow3" index="1"]
+mesh = SubResource("BoxMesh_copfk")
+
+[node name="ArmR" parent="Arrows/Arrow2/SmallArrow4" index="0"]
+mesh = SubResource("BoxMesh_4gkam")
+
+[node name="ArmL" parent="Arrows/Arrow2/SmallArrow4" index="1"]
+mesh = SubResource("BoxMesh_4gkam")
+
+[node name="Arrow3" parent="Arrows" unique_id=1746425771 instance=ExtResource("2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25, 0, 0)
+
+[node name="LargeArrow" parent="Arrows/Arrow3" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -12.86)
+
+[node name="ArmR" parent="Arrows/Arrow3/LargeArrow" index="0"]
+mesh = SubResource("BoxMesh_42h02")
+
+[node name="ArmL" parent="Arrows/Arrow3/LargeArrow" index="1"]
+mesh = SubResource("BoxMesh_42h02")
+
+[node name="ArmR" parent="Arrows/Arrow3/SmallArrow1" index="0"]
+mesh = SubResource("BoxMesh_3u3vs")
+
+[node name="ArmL" parent="Arrows/Arrow3/SmallArrow1" index="1"]
+mesh = SubResource("BoxMesh_3u3vs")
+
+[node name="ArmR" parent="Arrows/Arrow3/SmallArrow2" index="0"]
+mesh = SubResource("BoxMesh_dsqcd")
+
+[node name="ArmL" parent="Arrows/Arrow3/SmallArrow2" index="1"]
+mesh = SubResource("BoxMesh_dsqcd")
+
+[node name="ArmR" parent="Arrows/Arrow3/SmallArrow3" index="0"]
+mesh = SubResource("BoxMesh_6ja7u")
+
+[node name="ArmL" parent="Arrows/Arrow3/SmallArrow3" index="1"]
+mesh = SubResource("BoxMesh_6ja7u")
+
+[node name="ArmR" parent="Arrows/Arrow3/SmallArrow4" index="0"]
+mesh = SubResource("BoxMesh_p04md")
+
+[node name="ArmL" parent="Arrows/Arrow3/SmallArrow4" index="1"]
+mesh = SubResource("BoxMesh_p04md")
+
+[node name="Arrow4" parent="Arrows" unique_id=1214394624 instance=ExtResource("2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 37.5, 0, 0)
+
+[node name="LargeArrow" parent="Arrows/Arrow4" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -12.86)
+
+[node name="ArmR" parent="Arrows/Arrow4/LargeArrow" index="0"]
+mesh = SubResource("BoxMesh_b24al")
+
+[node name="ArmL" parent="Arrows/Arrow4/LargeArrow" index="1"]
+mesh = SubResource("BoxMesh_b24al")
+
+[node name="ArmR" parent="Arrows/Arrow4/SmallArrow1" index="0"]
+mesh = SubResource("BoxMesh_ki4nk")
+
+[node name="ArmL" parent="Arrows/Arrow4/SmallArrow1" index="1"]
+mesh = SubResource("BoxMesh_ki4nk")
+
+[node name="ArmR" parent="Arrows/Arrow4/SmallArrow2" index="0"]
+mesh = SubResource("BoxMesh_enab4")
+
+[node name="ArmL" parent="Arrows/Arrow4/SmallArrow2" index="1"]
+mesh = SubResource("BoxMesh_enab4")
+
+[node name="ArmR" parent="Arrows/Arrow4/SmallArrow3" index="0"]
+mesh = SubResource("BoxMesh_pu86q")
+
+[node name="ArmL" parent="Arrows/Arrow4/SmallArrow3" index="1"]
+mesh = SubResource("BoxMesh_pu86q")
+
+[node name="ArmR" parent="Arrows/Arrow4/SmallArrow4" index="0"]
+mesh = SubResource("BoxMesh_jaslw")
+
+[node name="ArmL" parent="Arrows/Arrow4/SmallArrow4" index="1"]
+mesh = SubResource("BoxMesh_jaslw")
+
+[node name="Arrow5" parent="Arrows" unique_id=1611874984 instance=ExtResource("2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.5, 0, 0)
+
+[node name="LargeArrow" parent="Arrows/Arrow5" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -12.86)
+
+[node name="ArmR" parent="Arrows/Arrow5/LargeArrow" index="0"]
+mesh = SubResource("BoxMesh_dftyl")
+
+[node name="ArmL" parent="Arrows/Arrow5/LargeArrow" index="1"]
+mesh = SubResource("BoxMesh_dftyl")
+
+[node name="ArmR" parent="Arrows/Arrow5/SmallArrow1" index="0"]
+mesh = SubResource("BoxMesh_vkvxg")
+
+[node name="ArmL" parent="Arrows/Arrow5/SmallArrow1" index="1"]
+mesh = SubResource("BoxMesh_vkvxg")
+
+[node name="ArmR" parent="Arrows/Arrow5/SmallArrow2" index="0"]
+mesh = SubResource("BoxMesh_5hmog")
+
+[node name="ArmL" parent="Arrows/Arrow5/SmallArrow2" index="1"]
+mesh = SubResource("BoxMesh_5hmog")
+
+[node name="ArmR" parent="Arrows/Arrow5/SmallArrow3" index="0"]
+mesh = SubResource("BoxMesh_hgdps")
+
+[node name="ArmL" parent="Arrows/Arrow5/SmallArrow3" index="1"]
+mesh = SubResource("BoxMesh_hgdps")
+
+[node name="ArmR" parent="Arrows/Arrow5/SmallArrow4" index="0"]
+mesh = SubResource("BoxMesh_jxg1b")
+
+[node name="ArmL" parent="Arrows/Arrow5/SmallArrow4" index="1"]
+mesh = SubResource("BoxMesh_jxg1b")
+
+[node name="Arrow6" parent="Arrows" unique_id=541444540 instance=ExtResource("2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25, 0, 0)
+
+[node name="LargeArrow" parent="Arrows/Arrow6" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -12.86)
+
+[node name="ArmR" parent="Arrows/Arrow6/LargeArrow" index="0"]
+mesh = SubResource("BoxMesh_y2tda")
+
+[node name="ArmL" parent="Arrows/Arrow6/LargeArrow" index="1"]
+mesh = SubResource("BoxMesh_y2tda")
+
+[node name="ArmR" parent="Arrows/Arrow6/SmallArrow1" index="0"]
+mesh = SubResource("BoxMesh_6vay2")
+
+[node name="ArmL" parent="Arrows/Arrow6/SmallArrow1" index="1"]
+mesh = SubResource("BoxMesh_6vay2")
+
+[node name="ArmR" parent="Arrows/Arrow6/SmallArrow2" index="0"]
+mesh = SubResource("BoxMesh_awy0r")
+
+[node name="ArmL" parent="Arrows/Arrow6/SmallArrow2" index="1"]
+mesh = SubResource("BoxMesh_awy0r")
+
+[node name="ArmR" parent="Arrows/Arrow6/SmallArrow3" index="0"]
+mesh = SubResource("BoxMesh_rr7rg")
+
+[node name="ArmL" parent="Arrows/Arrow6/SmallArrow3" index="1"]
+mesh = SubResource("BoxMesh_rr7rg")
+
+[node name="ArmR" parent="Arrows/Arrow6/SmallArrow4" index="0"]
+mesh = SubResource("BoxMesh_v3feh")
+
+[node name="ArmL" parent="Arrows/Arrow6/SmallArrow4" index="1"]
+mesh = SubResource("BoxMesh_v3feh")
+
+[node name="Arrow7" parent="Arrows" unique_id=153836718 instance=ExtResource("2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -37.5, 0, 0)
+
+[node name="LargeArrow" parent="Arrows/Arrow7" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -12.86)
+
+[node name="ArmR" parent="Arrows/Arrow7/LargeArrow" index="0"]
+mesh = SubResource("BoxMesh_60v1j")
+skeleton = NodePath("../../../..")
+
+[node name="ArmL" parent="Arrows/Arrow7/LargeArrow" index="1"]
+mesh = SubResource("BoxMesh_60v1j")
+skeleton = NodePath("../../../..")
+
+[node name="ArmR" parent="Arrows/Arrow7/SmallArrow1" index="0"]
+mesh = SubResource("BoxMesh_il632")
+skeleton = NodePath("../../../..")
+
+[node name="ArmL" parent="Arrows/Arrow7/SmallArrow1" index="1"]
+mesh = SubResource("BoxMesh_il632")
+skeleton = NodePath("../../../..")
+
+[node name="ArmR" parent="Arrows/Arrow7/SmallArrow2" index="0"]
+mesh = SubResource("BoxMesh_i3855")
+skeleton = NodePath("../../../..")
+
+[node name="ArmL" parent="Arrows/Arrow7/SmallArrow2" index="1"]
+mesh = SubResource("BoxMesh_i3855")
+skeleton = NodePath("../../../..")
+
+[node name="ArmR" parent="Arrows/Arrow7/SmallArrow3" index="0"]
+mesh = SubResource("BoxMesh_mngcq")
+skeleton = NodePath("../../../..")
+
+[node name="ArmL" parent="Arrows/Arrow7/SmallArrow3" index="1"]
+mesh = SubResource("BoxMesh_mngcq")
+skeleton = NodePath("../../../..")
+
+[node name="ArmR" parent="Arrows/Arrow7/SmallArrow4" index="0"]
+mesh = SubResource("BoxMesh_3g7t4")
+skeleton = NodePath("../../../..")
+
+[node name="ArmL" parent="Arrows/Arrow7/SmallArrow4" index="1"]
+mesh = SubResource("BoxMesh_3g7t4")
+skeleton = NodePath("../../../..")
+
+[node name="Fill" type="MeshInstance3D" parent="." unique_id=809870875]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -11.87)
+mesh = SubResource("PlaneMesh_e60b2")
+
+[node name="Border1" type="MeshInstance3D" parent="Fill" unique_id=469931437]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -11.6818)
+mesh = SubResource("PlaneMesh_ey5up")
+
+[node name="Border2" type="MeshInstance3D" parent="Fill" unique_id=680216777]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 11.7351)
+mesh = SubResource("PlaneMesh_ey5up")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1711748122]
+libraries/ = SubResource("AnimationLibrary_o8o4h")
+
+[editable path="Arrows/Arrow"]
+[editable path="Arrows/Arrow2"]
+[editable path="Arrows/Arrow3"]
+[editable path="Arrows/Arrow4"]
+[editable path="Arrows/Arrow5"]
+[editable path="Arrows/Arrow6"]
+[editable path="Arrows/Arrow7"]
