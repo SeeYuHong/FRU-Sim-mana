@@ -261,8 +261,9 @@ for sec in cfg["sections"]:
             par = attr(b, "parent")
             b = b.replace(f'parent="{par}"', f'parent="{new_parent}{par[len(old_parent):]}"', 1)
             if p == kn and sec.get("props"):
-                head, _, body = b.partition("\n")
-                b = head + "\n" + sec["props"] + ("\n" + body if body else "")
+                # Props go after the node's lines (script = ...): Godot drops a
+                # script property that is set before the script is assigned.
+                b = b.rstrip("\n") + "\n" + sec["props"]
             blocks_out.append(b)
         elif kind(b) == "sub_resource" and attr(b, "id") == sec["anim_resource"]:
             rest_kept.append(extra_track(b, sec, seq_name))

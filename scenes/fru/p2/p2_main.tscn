@@ -677,29 +677,28 @@ unique_name_in_owner = true
 unique_name_in_owner = true
 
 
-[node name="P2Chain" type="Node" parent="EncounterController" unique_id=1065707940]
+[node name="P2Chain" type="Node" parent="EncounterController" unique_id=1196123285]
 script = ExtResource("phase_chain")
 checkpoint_by_seq_id = {10: 0, 11: 1, 0: 2}
 start_arg = "--p2-start="
 
-[node name="DiamondDustSeq" type="Node" parent="EncounterController/P2Chain" unique_id=321096034]
+[node name="DiamondDustSeq" type="Node" parent="EncounterController/P2Chain" unique_id=782122791]
 script = ExtResource("sec0")
 
-[node name="DiamondDustAnim" type="AnimationPlayer" parent="EncounterController/P2Chain/DiamondDustSeq" unique_id=1419387525]
+[node name="DiamondDustAnim" type="AnimationPlayer" parent="EncounterController/P2Chain/DiamondDustSeq" unique_id=1346521475]
 unique_name_in_owner = true
 libraries/ = SubResource("AnimationLibrary_sec0")
 
-[node name="MirrorMirrorSeq" type="Node" parent="EncounterController/P2Chain" unique_id=1518259394]
+[node name="MirrorMirrorSeq" type="Node" parent="EncounterController/P2Chain" unique_id=942747679]
 script = ExtResource("sec1")
 
-[node name="MirrorMirrorAnim" type="AnimationPlayer" parent="EncounterController/P2Chain/MirrorMirrorSeq" unique_id=714537502]
+[node name="MirrorMirrorAnim" type="AnimationPlayer" parent="EncounterController/P2Chain/MirrorMirrorSeq" unique_id=1741665945]
 unique_name_in_owner = true
 libraries/ = SubResource("AnimationLibrary_sec1")
 
 [node name="LightRampSeq" type="Node" parent="EncounterController/P2Chain" unique_id=2002218370]
-force_strat = 3
 script = ExtResource("23")
-
+force_strat = 3
 
 [node name="LightRampAnim" type="AnimationPlayer" parent="EncounterController/P2Chain/LightRampSeq" unique_id=1003585323]
 unique_name_in_owner = true
@@ -707,7 +706,7 @@ root_node = NodePath("../..")
 libraries/ = SubResource("AnimationLibrary_svxln")
 
 
-[node name="TetherController" parent="." unique_id=1932133461 instance=ExtResource("tether_ctrl")]
+[node name="TetherController" parent="." unique_id=166105563 instance=ExtResource("tether_ctrl")]
 unique_name_in_owner = true
 
 [node name="Arena" type="Node3D" parent="." unique_id=1827765252]
@@ -759,25 +758,25 @@ mesh = SubResource("ArrayMesh_qwbij")
 skeleton = NodePath("")
 
 
-[node name="ReflectionModel" parent="Enemies" unique_id=906073567 instance=ExtResource("fb_placeholder")]
+[node name="ReflectionModel" parent="Enemies" unique_id=399165441 instance=ExtResource("fb_placeholder")]
 unique_name_in_owner = true
 transform = Transform3D(1.22, 0, 0, 0, 1.22, 0, 0, 0, 1.22, 0.000, 0, 0.000)
 visible = false
 label_text = "Oracle's Reflection"
 
-[node name="BlueMirror" parent="Enemies" unique_id=1920726699 instance=ExtResource("fb_placeholder")]
+[node name="BlueMirror" parent="Enemies" unique_id=527106033 instance=ExtResource("fb_placeholder")]
 unique_name_in_owner = true
 transform = Transform3D(1.22, 0, 0, 0, 1.22, 0, 0, 0, 1.22, 0.000, 0, 0.000)
 visible = false
 label_text = "Frozen Mirror (blue)"
 
-[node name="RedMirrorA" parent="Enemies" unique_id=1059692988 instance=ExtResource("fb_placeholder")]
+[node name="RedMirrorA" parent="Enemies" unique_id=515574065 instance=ExtResource("fb_placeholder")]
 unique_name_in_owner = true
 transform = Transform3D(1.22, 0, 0, 0, 1.22, 0, 0, 0, 1.22, 0.000, 0, 0.000)
 visible = false
 label_text = "Frozen Mirror (red)"
 
-[node name="RedMirrorB" parent="Enemies" unique_id=900832153 instance=ExtResource("fb_placeholder")]
+[node name="RedMirrorB" parent="Enemies" unique_id=805251341 instance=ExtResource("fb_placeholder")]
 unique_name_in_owner = true
 transform = Transform3D(1.22, 0, 0, 0, 1.22, 0, 0, 0, 1.22, 0.000, 0, 0.000)
 visible = false

@@ -587,6 +587,10 @@ func four_four_party_setup() -> void :
 
 	if lr_north_lineup.size() > 3:
 		lr_south_lineup.append(lr_north_lineup.pop_front())
+	elif lr_south_lineup.size() > 3 and strat == Strat.MANA:
+		# Mana counts tethered players clockwise from H1 (Tuufless lr_44_east):
+		# D4 joins North as the 3rd tower (NE) and D1 stays last (SE).
+		lr_north_lineup.push_front(lr_south_lineup.pop_back())
 	elif lr_south_lineup.size() > 3:
 		lr_north_lineup.append(lr_south_lineup.pop_front())
 
@@ -595,6 +599,9 @@ func four_four_party_setup() -> void :
 		"s0": lr_south_lineup[0], "s1": lr_south_lineup[1], "s2": lr_south_lineup[2], 
 		"n_puddle": spread_keys[0], "s_puddle": spread_keys[1], 
 	}
+
+	if OS.get_cmdline_user_args().has("--p2-debug"):
+		print("LR: strat %d | %s" % [strat, lr_party])
 
 	var valid_orb_keys = ["n0", "n1", "n2", "s0", "s1", "s2"]
 	var orb_index_1 = randi_range(0, 5)
