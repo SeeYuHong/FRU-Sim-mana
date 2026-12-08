@@ -58,8 +58,12 @@ const PUDDLE_RADIUS: = 12.0
 const PUDDLE_LIFETIME: = 6.0
 const PUDDLE_COLOR: = Color(1.0, 0.55, 0.6, 0.35)
 const ICE_FLOOR_COLOR: = Color(0.6, 0.9, 1.0, 0.18)
+# Twin cones (Tuufless diagram, user 2026-12-09): back = 90° wedge behind the
+# Reflection out to the wall; front = the other 270° (whole arena but that wedge).
+# Cones can't exceed 180°, so the front hit is three 90° cones (inward, left, right).
 const TWIN_ANGLE: = 90.0
-const TWIN_FRONT_LENGTH: = 70.0
+const TWIN_FRONT_LENGTH: = 70.0   # inward piece: across the arena
+const TWIN_SIDE_LENGTH: = 50.0    # side pieces: out to the wall
 const TWIN_BACK_LENGTH: = 30.0
 const TWIN_COLOR: = Color(0.6, 0.85, 1.0, 0.5)
 const RAY_WIDTH: = 7.0
@@ -479,9 +483,19 @@ func ice_off() -> void:
 
 func twin_cone(front: bool) -> void:
 	var p: = DiamondDustPos.polar(reflection_dir, REFLECTION_R)
-	var dir: = -p.normalized() if front else p.normalized()
-	ground_aoe_controller.spawn_cone(p, TWIN_ANGLE, TWIN_FRONT_LENGTH if front else TWIN_BACK_LENGTH,
-		p + dir * 10.0, AOE_LIFETIME, TWIN_COLOR, [0, 0, "Twin Silence" if silence else "Twin Stillness"])
+	var spell: = "Twin Silence" if silence else "Twin Stillness"
+	if not front:
+		spawn_twin_piece(p, p.normalized(), TWIN_BACK_LENGTH, spell)
+		return
+	var inward: = -p.normalized()
+	spawn_twin_piece(p, inward, TWIN_FRONT_LENGTH, spell)
+	spawn_twin_piece(p, inward.rotated(PI / 2.0), TWIN_SIDE_LENGTH, spell)
+	spawn_twin_piece(p, inward.rotated(-PI / 2.0), TWIN_SIDE_LENGTH, spell)
+
+
+func spawn_twin_piece(origin: Vector2, dir: Vector2, length: float, spell: String) -> void:
+	ground_aoe_controller.spawn_cone(origin, TWIN_ANGLE, length, origin + dir * 10.0,
+		AOE_LIFETIME, TWIN_COLOR, [0, 0, spell])
 
 
 # ------------------------------------------------------------------ Hallowed Ray

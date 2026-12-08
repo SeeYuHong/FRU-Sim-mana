@@ -50,6 +50,12 @@ const GLORY_RADIUS: = 45.0
 const GLORY_LIFETIME: = 0.5
 const GLORY_COLOR: = Color(1.0, 0.85, 0.4, 0.35)
 # Where each tethered player goes when tethered (steps 17-20).
+# Random reaction times (seconds, min/max) before bots move, so they don't snap
+# into place the instant a tether appears. Worst cases still arrive before the
+# next Floating Fetters root (the West swap is the tightest: ~0.5 s spare).
+const TETHER_REACTION: = Vector2(0.4, 1.0)   # tethered player heads to their side
+const SETUP_REACTION: = Vector2(0.5, 1.6)    # sides form after tether 4
+const SWAP_REACTION: = Vector2(0.3, 0.7)     # inner/outer swap after a resolve
 const TETHER_SPOTS: = [
 	Vector2(0, -FallOfFaithPos.INNER), Vector2(0, FallOfFaithPos.INNER),
 	Vector2(0, -FallOfFaithPos.OUTER), Vector2(0, FallOfFaithPos.OUTER),
@@ -75,6 +81,8 @@ var tethers: Array[Tether] = []
 # Untethered players joining each side, in priority order (index 0 = North).
 var west_joiners: Array[String] = []
 var east_joiners: Array[String] = []
+# Per-character move counter, so a newer move cancels a pending delayed one.
+var move_gen: Dictionary = {}
 
 
 func start_sequence(new_party: Dictionary) -> void:
@@ -138,8 +146,8 @@ func tether_4() -> void:
 	spawn_tether(3)
 	assign_joiners()
 	# Each side sets up for its first resolution (West: tether 1, East: tether 2).
-	setup_side(FallOfFaithPos.WEST, 0, 2, west_joiners)
-	setup_side(FallOfFaithPos.EAST, 1, 3, east_joiners)
+	setup_side(FallOfFaithPos.WEST, 0, 2, west_joiners, SETUP_REACTION)
+	setup_side(FallOfFaithPos.EAST, 1, 3, east_joiners, SETUP_REACTION)
 
 
 ## 13.2 / 16.2 / 18.5 / 20.9 (cactbot 102.2 / 105.2 / 107.5 / 109.9)
@@ -179,12 +187,12 @@ func resolve_4() -> void:
 ## 16.8 (just after tether 1 resolves)
 func swap_west() -> void:
 	# T3 moves in to be resolved, T1 moves out.
-	setup_side(FallOfFaithPos.WEST, 2, 0, west_joiners)
+	setup_side(FallOfFaithPos.WEST, 2, 0, west_joiners, SWAP_REACTION)
 
 
 ## 19.7 (just after tether 2 resolves)
 func swap_east() -> void:
-	setup_side(FallOfFaithPos.EAST, 3, 1, east_joiners)
+	setup_side(FallOfFaithPos.EAST, 3, 1, east_joiners, SWAP_REACTION)
 
 
 ## 27.3
@@ -220,7 +228,7 @@ func spawn_tether(index: int) -> void:
 	var target: Node3D = party[tether_keys[index]]
 	var tether: = tether_controller.spawn_tether(source, target, color, Color.BLACK, 0.0, TETHER_SIZE)
 	tethers.append(tether)
-	move_char(tether_keys[index], TETHER_SPOTS[index])
+	move_char_late(tether_keys[index], TETHER_SPOTS[index], TETHER_REACTION)
 	print("Tether %d: %s %s" % [index + 1, element_name(tether_elements[index]), tether_keys[index]])
 
 
@@ -317,16 +325,17 @@ func assign_joiners() -> void:
 
 # Positions one side for the resolution of tether `active` (rooted at the inner
 # spot). `other` is the side's other tethered player, `joiners` the two untethered.
-func setup_side(side: int, active: int, other: int, joiners: Array[String]) -> void:
-	move_char(tether_keys[active], FallOfFaithPos.inner(side))
+func setup_side(side: int, active: int, other: int, joiners: Array[String],
+		reaction: Vector2) -> void:
+	move_char_late(tether_keys[active], FallOfFaithPos.inner(side), reaction)
 	if tether_elements[active] == Element.LIGHTNING:
-		move_char(joiners[0], FallOfFaithPos.spread_north(side))
-		move_char(joiners[1], FallOfFaithPos.spread_south(side))
-		move_char(tether_keys[other], FallOfFaithPos.outer(side))
+		move_char_late(joiners[0], FallOfFaithPos.spread_north(side), reaction)
+		move_char_late(joiners[1], FallOfFaithPos.spread_south(side), reaction)
+		move_char_late(tether_keys[other], FallOfFaithPos.outer(side), reaction)
 	else:
-		move_char(tether_keys[other], FallOfFaithPos.stack(side, 0))
-		move_char(joiners[0], FallOfFaithPos.stack(side, 1))
-		move_char(joiners[1], FallOfFaithPos.stack(side, 2))
+		move_char_late(tether_keys[other], FallOfFaithPos.stack(side, 0), reaction)
+		move_char_late(joiners[0], FallOfFaithPos.stack(side, 1), reaction)
+		move_char_late(joiners[1], FallOfFaithPos.stack(side, 2), reaction)
 
 
 # Run the game with `-- --fof-debug` to print every character's position.
@@ -351,8 +360,25 @@ func log_fails() -> void:
 
 
 func move_char(key: String, pos: Vector2) -> void:
+	move_gen[key] = move_gen.get(key, 0) + 1  # cancels any pending delayed move
 	var pc: PlayableCharacter = party[key]
 	pc.move_to(pos)
+
+
+# Like move_char, but after a random human reaction time (each bot reacts on
+# its own, so the side doesn't snap into place all at once).
+func move_char_late(key: String, pos: Vector2, reaction: Vector2) -> void:
+	move_gen[key] = move_gen.get(key, 0) + 1
+	var gen: int = move_gen[key]
+	var delay: = randf_range(reaction.x, reaction.y)
+	# Bound method (not a lambda): the connection drops cleanly if the sequence is reset.
+	get_tree().create_timer(delay, false).timeout.connect(delayed_move.bind(key, pos, gen))
+
+
+func delayed_move(key: String, pos: Vector2, gen: int) -> void:
+	if move_gen.get(key) == gen:
+		var pc: PlayableCharacter = party[key]
+		pc.move_to(pos)
 
 
 func element_color(element: Element) -> Color:

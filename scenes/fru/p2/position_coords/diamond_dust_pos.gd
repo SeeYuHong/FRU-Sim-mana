@@ -34,9 +34,10 @@ const ICICLE_R: = 35.4
 # Sinbound Holy: groups walk the edge, dropping a puddle every 22 degrees.
 const EDGE_R: = 42.0
 const PUDDLE_STEP: = 22.0
-# Twin Silence/Stillness: front = far edge opposite the Reflection; behind = just past it.
+# Twin Silence/Stillness: front = opposite side of the Reflection, behind = just past it.
+# FRONT_R + BEHIND_R = FruGlobal.ICE_SLIDE_DISTANCE, so one press goes front <-> behind.
 const FRONT_R: = 42.0
-const BEHIND_R: = 26.0
+const BEHIND_R: = 34.0
 const RAY_GATHER_R: = 12.0
 
 

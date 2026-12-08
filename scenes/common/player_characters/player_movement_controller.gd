@@ -52,6 +52,7 @@ var strafe_right: = false
 var running: = false
 var last_input_back: = false
 var is_frozen: = false
+var ice_slide_ready: = true  # FRU ice floor: false until the movement keys are released
 var spectate_mode: bool
 
 @onready var player: Player = $".."
@@ -106,7 +107,14 @@ func _physics_process(delta: float) -> void :
 
 	var dir: = (twist_pivot.transform.basis * Vector3(input.x, 0, input.y)).normalized()
 	# Ice floor (FRU P2 Diamond Dust): one press = one fixed slide in that direction.
+	# Keys must be released between slides: holding a direction used to chain a
+	# second full slide the moment the first ended (felt like sliding too far).
+	if input == Vector2.ZERO:
+		ice_slide_ready = true
 	if FruGlobal.ice_floor and input != Vector2.ZERO and player.is_on_floor():
+		if not ice_slide_ready:
+			return
+		ice_slide_ready = false
 		var dest: = player.global_position + dir * FruGlobal.ICE_SLIDE_DISTANCE
 		player.velocity = Vector3(0, player.velocity.y, 0)
 		player.model.rotation.y = atan2(-dir.x, -dir.z)

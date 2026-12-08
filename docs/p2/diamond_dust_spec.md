@@ -66,8 +66,8 @@ Built in two slices:
 | 34.2 | — | — | groups walk to their case end spot |
 | 33.0 | — | Shining Armor castbar | |
 | 36.5 | — | — | bots face outward |
-| 37.9 | 263.9 | **Shining Armor** gaze + **Frost Armor** | gaze from the centre (±45°); puddles checked; floor turns to ice; bots slide to the front (edge opposite the Reflection, r 42) |
-| 41.5 | — | Twin castbar | Stillness: bots slide behind the Reflection (r 26) first |
+| 37.9 | 263.9 | **Shining Armor** gaze + **Frost Armor** | gaze from the centre (±45°); puddles checked; floor turns to ice; bots slide to the front (opposite the Reflection, r 42) |
+| 41.5 | — | Twin castbar | Stillness: bots slide behind the Reflection (r 34) first |
 | 44.5 | 270.5 | Twin hit 1 | Silence = back cone, Stillness = front cone (90°) `[0, 0]` |
 | 44.6 | — | — | slide to the other side |
 | 46.6 | 272.6 | Twin hit 2 | the other cone |
@@ -82,4 +82,4 @@ Holy cases (rel = Reflection − group-1 end): 0/180 → both 180° CW; 90/270 �
 - **263.9 Shining Armor + Frost Armor:** gaze (look away from the centre) and the floor turns to ice.
 - **270.5 / 272.6 Twin Silence/Stillness:** cones from the Reflection. Silence = back first, then front; Stillness = front first, then back.
 - **283.3 Hallowed Ray:** line stack from the centre.
-- Ice (user 2026-12-04): each press = one fixed slide (built as 68 sim units in 1.2 s = front spot ↔ behind spot). Twin cones 90° (user). ⚠️ Puddle size (≈ r 13 from the diagram).
+- Ice (user 2026-12-04): each press = one fixed slide (built as 76 sim units ≈ 80% of the arena diameter in 1.2 s = front spot (r 42) ↔ behind spot (r 34); user 2026-12-09 after trying 68 (too far) and 48 (too short)). Twin cones (user 2026-12-09, Tuufless diagram): back = 90° wedge behind the Reflection, front = the other 270° (built from three 90° cones). ⚠️ Puddle size (≈ r 13 from the diagram).

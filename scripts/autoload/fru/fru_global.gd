@@ -45,7 +45,7 @@ extends Node
 var p2_force_puddles: = false
 # Diamond Dust ice floor: while true, a move input launches one fixed slide
 # (player_movement_controller.gd). Sequences must reset it when they end.
-const ICE_SLIDE_DISTANCE: = 68.0
+const ICE_SLIDE_DISTANCE: = 76.0  # ~80% of the arena diameter (user 2026-12-09)
 const ICE_SLIDE_TIME: = 1.2
 var ice_floor: = false
 
