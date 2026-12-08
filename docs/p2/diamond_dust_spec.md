@@ -26,8 +26,9 @@ Built in two slices:
 | 2.8 | 228.8 | Mirror Image | Oracle's Reflection appears at the centre |
 | 4.9 | 230.9 | Diamond Dust castbar (5 s) | |
 | 9.9 | 235.9 | Diamond Dust | raid-wide (visual) |
-| 12.6 | ~238.6 | Axe/Scythe Kick castbar (6 s, estimated) | icicle telegraphs for waves 1, 2 and 3 |
+| 12.6 | ~238.6 | Axe/Scythe Kick castbar (6 s, estimated) + spoken tell | battle-talk box "Oracle's Reflection: Cleave!" (Axe) / "Reap!" (Scythe) for 4 s; wave 1 icicle telegraph (the "1" circles) |
 | 13.5 | — | Frigid Stone markers (time estimated) | on T/H or DPS (random) |
+| 13.7 / 14.6 | — | icicle telegraphs appear one wave at a time (user report 2026-12-08; spacing estimated) | wave 2, then wave 3 |
 | 13.6 | — | — | bots (rotated 45° CW if needed) to the kick spots |
 | 18.6 | 244.6 | **Axe Kick** circle r 37.8 / **Scythe Kick** donut, safe inside r 9.5 | `[0, 0]` |
 | 18.7 | — | — | Axe: baiters move in. Scythe: droppers move out to r 19.5 |

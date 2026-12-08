@@ -189,16 +189,26 @@ func diamond_dust() -> void:
 	ground_aoe_controller.spawn_circle(Vector2.ZERO, 47.0, AOE_LIFETIME, ICE_COLOR)
 
 
-## 12.6: kick castbar + icicle telegraphs for all 3 waves.
+## 12.6: kick castbar + the Reflection's spoken tell ("Cleave!" = Axe Kick,
+## "Reap!" = Scythe Kick) + the first icicle pair's telegraph.
 func cast_kick() -> void:
 	cast_bar.cast("Axe Kick" if axe else "Scythe Kick", KICK_CAST)
 	reflection.glow(ICE_COLOR)
+	BattleTalk.say(self, "Oracle's Reflection", "Cleave!" if axe else "Reap!", 4.0)
 	for dir: int in wave_dirs(1):
 		spawn_icicle_tell(dir, 21.6 - 12.6)
+
+
+## 13.7 (time estimated): icicle telegraphs appear one wave at a time.
+func icicle_tell_2() -> void:
 	for dir: int in wave_dirs(2):
-		spawn_icicle_tell(dir, 25.6 - 12.6)
+		spawn_icicle_tell(dir, 25.6 - 13.7)
+
+
+## 14.6 (time estimated)
+func icicle_tell_3() -> void:
 	for dir: int in wave_dirs(3):
-		spawn_icicle_tell(dir, 29.5 - 12.6)
+		spawn_icicle_tell(dir, 29.5 - 14.6)
 
 
 ## 13.5: Frigid Stone markers.
@@ -431,6 +441,7 @@ func shining_armor() -> void:
 func cast_twin() -> void:
 	cast_bar.cast("Twin Silence" if silence else "Twin Stillness", TWIN_CAST)
 	reflection.glow(TWIN_COLOR)
+	BattleTalk.say(self, "Oracle's Reflection", "Twin Silence" if silence else "Twin Stillness", TWIN_CAST)
 
 
 ## 41.6: Stillness hits the front first, so slide behind the Reflection.

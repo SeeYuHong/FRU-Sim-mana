@@ -123,7 +123,8 @@ CONFIGS = {
                  times=[
                      (0.3, "cast_mirror_image"), (0.5, "move_to_spread"), (2.8, "mirror_image"),
                      (4.9, "cast_diamond_dust"), (9.9, "diamond_dust"), (12.6, "cast_kick"),
-                     (13.5, "frigid_stone_markers"), (13.6, "move_to_kick"), (18.6, "kick"),
+                     (13.5, "frigid_stone_markers"), (13.6, "move_to_kick"), (13.7, "icicle_tell_2"),
+                     (14.6, "icicle_tell_3"), (18.6, "kick"),
                      (18.7, "move_after_kick"), (19.5, "house_of_light"), (21.2, "frigid_stone"),
                      (21.3, "move_to_stack"), (21.6, "icicle_1"), (22.4, "reflection_moves"),
                      (25.5, "heavenly_strike"), (25.6, "icicle_2"), (26.0, "cast_sinbound_holy"), (27.0, "move_holy_1"),
