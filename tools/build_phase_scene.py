@@ -106,6 +106,7 @@ CONFIGS = {
         uid="uid://4p6r7onjjm07",
         root_name="P2Main",
         header="P2 Config",
+        enc_menu="res://scenes/fru/p2/p2_chain_enc_menu.gd",
         chain_node="P2Chain",
         checkpoints="{10: 0, 11: 1, 0: 2}",
         start_arg="--p2-start=",
@@ -305,7 +306,7 @@ _data = {{
 
 SECTIONS = cfg["sections"]
 new_ext = [
-    '[ext_resource type="Script" path="res://scenes/fru/p1/p1_enc_menu.gd" id="phase_enc_menu"]',
+    f'[ext_resource type="Script" path="{cfg.get("enc_menu", "res://scenes/fru/p1/p1_enc_menu.gd")}" id="phase_enc_menu"]',
     f'[ext_resource type="Script" path="{CHAIN_SCRIPT}" id="phase_chain"]',
     *(f'[ext_resource type="Script" path="{sec["script"]}" id="sec{i}"]' for i, sec in enumerate(SECTIONS)
       if "script" in sec),

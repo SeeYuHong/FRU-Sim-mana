@@ -27,8 +27,8 @@ Checked 2026-12-04 against the Tuufless P2 page (steps 12–15), diagrams `mirro
 
 ## Positions
 - **Fan at the boss:** tanks at the sides, DPS between, 6 from the boss centre, at −100/−33/+33/+100° from "outward" (MT, D1, D2, ST).
-- **Fan at a mirror:** 6.5 from the mirror, at −75/−30/+30/+75° from "inward" (H1/MT, D3/D1, D4/D2, H2/ST).
-- **Banish:** read from diagrams 04a/04b with the melee red mirror as the reference. The layout is mirrored when the ranged red mirror is CCW of the melee one. Tanks stay at the edge and healers come toward the centre. Pairs are MT+D1, ST+D2, H1+D3, H2+D4.
+- **Fan at a mirror:** 6.5 from the mirror, at −75/−30/+30/+75° from "inward": ranged H1, D3, D4, H2 (left/right facing in); melee ST, D2, D1, MT (left/right boss-relative = facing out, so MT is on the ranged group's H2 side). Fixed 2026-12-09: melee were flipped.
+- **Banish:** read from diagrams 04a/04b with the melee red mirror as the reference. The layout is mirrored when the ranged red mirror is CCW of the melee one. In that case everyone keeps the side they stood on at the red mirror (user 2026-12-09), so MT/ST, D1/D2, H1/H2, D3/D4 take each other's mirrored spots. Tanks stay at the edge and healers come toward the centre. Pairs are MT+D1, ST+D2, H1+D3, H2+D4.
 
 ## Sizes (⚠️ from diagrams / reused)
 - Scythe Kick donut outer radius 47: in diagram 02 the boss and mirror donuts only overlap in the middle.

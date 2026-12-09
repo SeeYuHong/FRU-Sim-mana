@@ -20,7 +20,10 @@ const RED_BOSS_R: = 30.0        # boss pulled toward the melee red mirror
 const BOSS_FAN: = {"t1": -100.0, "m1": -33.0, "m2": 33.0, "t2": 100.0}
 const BOSS_FAN_D: = 6.0
 # Fan around a mirror (degrees from "inward", the mirror's direction to the centre).
-const MIRROR_FAN: = {"t1": -75.0, "m1": -30.0, "m2": 30.0, "t2": 75.0,
+# Tuufless step 13/14: healers/ranged split left/right mirror-relative facing in
+# (H1 left); tanks/melee split left/right boss-relative, i.e. facing out at the red
+# mirror (MT left), so the melee side is the mirror image of the ranged one.
+const MIRROR_FAN: = {"t1": 75.0, "m1": 30.0, "m2": -30.0, "t2": -75.0,
 	"h1": -75.0, "r1": -30.0, "r2": 30.0, "h2": 75.0}
 const MIRROR_FAN_D: = 6.5
 
@@ -53,10 +56,17 @@ static func mirror_fan(key: String, dir: float) -> Vector2:
 	return mirror_pos(dir) + polar(dir + 180.0 + MIRROR_FAN[key], MIRROR_FAN_D)
 
 
+# Left/right partner, for the mirrored Banish layout.
+const SIDE_SWAP: = {"t1": "t2", "t2": "t1", "m1": "m2", "m2": "m1",
+	"h1": "h2", "h2": "h1", "r1": "r2", "r2": "r1"}
+
+
 # Banish III spot. `melee_dir` = melee red mirror; `sign` = +1 if the ranged red
-# mirror is 90 CW of it, -1 if 90 CCW (the layout is mirrored).
+# mirror is 90 CW of it, -1 if 90 CCW (the layout is mirrored). In the mirrored
+# layout everyone keeps the side they stood on at the red mirror (user 2026-12-09),
+# so MT/ST, D1/D2, H1/H2, D3/D4 take each other's mirrored spots.
 static func banish(key: String, spread: bool, melee_dir: float, sign: float) -> Vector2:
-	var e: Array = (SPREAD if spread else PAIRS)[key]
+	var e: Array = (SPREAD if spread else PAIRS)[key if sign > 0.0 else SIDE_SWAP[key]]
 	var pos: = polar(melee_dir + sign * float(e[0]), float(e[1]))
 	if not spread and key in ["m1", "m2", "r1", "r2"]:
 		pos += polar(melee_dir + sign * float(e[0]) + 90.0, PAIR_JITTER * 2.0)

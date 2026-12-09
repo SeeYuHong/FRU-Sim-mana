@@ -43,6 +43,8 @@ extends Node
 
 
 var p2_force_puddles: = false
+# Light Rampant: force the player to be tethered (no Lightsteeped puddles).
+var p2_force_tether: = false
 # Diamond Dust ice floor: while true, a move input launches one fixed slide
 # (player_movement_controller.gd). Sequences must reset it when they end.
 const ICE_SLIDE_DISTANCE: = 76.0  # ~80% of the arena diameter (user 2026-12-09)

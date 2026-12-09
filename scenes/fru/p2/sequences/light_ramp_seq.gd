@@ -555,9 +555,14 @@ func four_four_party_setup() -> void :
 	if FruGlobal.p2_force_puddles:
 		var player: PlayableCharacter = get_tree().get_first_node_in_group("player")
 		spread_keys_index.append(lightsteeped_keys.find(player.get_role()))
+	# Forced tether: the player's index can never be picked as a puddle baiter.
+	var excluded: = -1
+	if FruGlobal.p2_force_tether and not FruGlobal.p2_force_puddles:
+		var player: PlayableCharacter = get_tree().get_first_node_in_group("player")
+		excluded = lightsteeped_keys.find(player.get_role())
 	while spread_keys_index.size() < 2:
 		var rand = randi_range(0, 7)
-		if spread_keys_index.has(rand):
+		if spread_keys_index.has(rand) or rand == excluded:
 			continue
 		spread_keys_index.append(rand)
 
@@ -601,7 +606,8 @@ func four_four_party_setup() -> void :
 	}
 
 	if OS.get_cmdline_user_args().has("--p2-debug"):
-		print("LR: strat %d | %s" % [strat, lr_party])
+		var player: PlayableCharacter = get_tree().get_first_node_in_group("player")
+		print("LR: strat %d | player %s | puddles %s | %s" % [strat, player.get_role(), spread_keys, lr_party])
 
 	var valid_orb_keys = ["n0", "n1", "n2", "s0", "s1", "s2"]
 	var orb_index_1 = randi_range(0, 5)
