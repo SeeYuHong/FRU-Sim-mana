@@ -31,6 +31,12 @@ const BURNISHED_GLORY_CAST: = 5.0
 
 const FLOATING_FETTERS_ICON = preload("uid://b2812k8oyvm7s")
 const FETTERS_DEBUFF: = "floating_fetters"
+# Prey (status 41B) goes on each tethered player with the tether and comes off
+# when it resolves (user's ACT log 2026-12-09).
+const PREY_ICON = preload("res://scenes/ui/auras/debuff_icons/fru/p1/prey.tscn")
+const PREY_DEBUFF: = "prey"
+# Tether spawn / resolve times (from the timeline) for the Prey timer.
+const TETHER_TIMES: = [[2.7, 16.5], [5.2, 19.4], [7.7, 21.8], [10.2, 24.3]]
 
 # Sinsmite (lightning): cones at the 3 players closest to the tethered player.
 const SINSMITE_ANGLE: = 60.0
@@ -51,11 +57,15 @@ const GLORY_LIFETIME: = 0.5
 const GLORY_COLOR: = Color(1.0, 0.85, 0.4, 0.35)
 # Where each tethered player goes when tethered (steps 17-20).
 # Random reaction times (seconds, min/max) before bots move, so they don't snap
-# into place the instant a tether appears. Worst cases still arrive before the
-# next Floating Fetters root (the West swap is the tightest: ~0.5 s spare).
-const TETHER_REACTION: = Vector2(0.4, 1.0)   # tethered player heads to their side
-const SETUP_REACTION: = Vector2(0.5, 1.6)    # sides form after tether 4
-const SWAP_REACTION: = Vector2(0.3, 0.7)     # inner/outer swap after a resolve
+# into place the instant a tether appears (slowed down, user 2026-12-09). Bots
+# still arrive before the cleave that needs them (tightest: sides after tether 4,
+# ~0.6 s spare before resolve 1). Floating Fetters only roots the real player, so
+# in Spectate the player's own delay is capped at PLAYER_MAX_REACTION to reach
+# the inner spot before being rooted.
+const TETHER_REACTION: = Vector2(1.0, 2.0)   # tethered player heads to their side
+const SETUP_REACTION: = Vector2(1.2, 2.8)    # sides form after tether 4
+const SWAP_REACTION: = Vector2(0.8, 2.0)     # inner/outer swap after a resolve
+const PLAYER_MAX_REACTION: = 0.5
 const TETHER_SPOTS: = [
 	Vector2(0, -FallOfFaithPos.INNER), Vector2(0, FallOfFaithPos.INNER),
 	Vector2(0, -FallOfFaithPos.OUTER), Vector2(0, FallOfFaithPos.OUTER),
@@ -228,6 +238,8 @@ func spawn_tether(index: int) -> void:
 	var target: Node3D = party[tether_keys[index]]
 	var tether: = tether_controller.spawn_tether(source, target, color, Color.BLACK, 0.0, TETHER_SIZE)
 	tethers.append(tether)
+	var pc: PlayableCharacter = party[tether_keys[index]]
+	pc.add_debuff(PREY_ICON, TETHER_TIMES[index][1] - TETHER_TIMES[index][0], false, PREY_DEBUFF)
 	move_char_late(tether_keys[index], TETHER_SPOTS[index], TETHER_REACTION)
 	print("Tether %d: %s %s" % [index + 1, element_name(tether_elements[index]), tether_keys[index]])
 
@@ -240,6 +252,7 @@ func resolve_tether(index: int) -> void:
 	else:
 		cast_sinsmite(index)
 	release_fetters(index)
+	(party[tether_keys[index]] as PlayableCharacter).remove_debuff(PREY_DEBUFF)
 	if is_instance_valid(tethers[index]):
 		tethers[index].queue_free()
 	tether_sources[index].clear_glow()
@@ -371,6 +384,8 @@ func move_char_late(key: String, pos: Vector2, reaction: Vector2) -> void:
 	move_gen[key] = move_gen.get(key, 0) + 1
 	var gen: int = move_gen[key]
 	var delay: = randf_range(reaction.x, reaction.y)
+	if (party[key] as PlayableCharacter).is_player():
+		delay = minf(delay, PLAYER_MAX_REACTION)
 	# Bound method (not a lambda): the connection drops cleanly if the sequence is reset.
 	get_tree().create_timer(delay, false).timeout.connect(delayed_move.bind(key, pos, gen))
 

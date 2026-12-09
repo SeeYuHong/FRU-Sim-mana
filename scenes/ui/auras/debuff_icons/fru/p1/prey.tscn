@@ -1,0 +1,10 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://scenes/ui/auras/debuff_icons/fru/p1/prey.png" id="1"]
+
+[node name="PreyIcon" type="TextureRect"]
+size_flags_horizontal = 8
+size_flags_vertical = 8
+tooltip_text = "Prey: tethered for Fall of Faith (placeholder icon)"
+texture = ExtResource("1")
+metadata/debuff_name = "prey"
